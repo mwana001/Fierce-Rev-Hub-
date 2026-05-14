@@ -1,0 +1,50 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "ggENvh6bm9cvuimg73pF0"
+uri = "file://artifacts/fierce-rev/public/images/hero-car.png"
+type = "image"
+title = "Hero background car"
+
+[[generated]]
+id = "I_mkKJkscnh3xVY3NQubO"
+uri = "file://artifacts/fierce-rev/public/images/steering-wheel.png"
+type = "image"
+title = "Carbon steering wheel"
+
+[[generated]]
+id = "14Pi-O9e7xB0YuDUgkgdL"
+uri = "file://artifacts/fierce-rev/public/images/shift-knob.png"
+type = "image"
+title = "Aluminum shift knob"
+
+[[generated]]
+id = "lXhLkocRZtw70olaCwjrs"
+uri = "file://artifacts/fierce-rev/public/images/racing-seat.png"
+type = "image"
+title = "Racing seat"
+
+[[generated]]
+id = "8bVvPiYmk0SLKTMfBzY7r"
+uri = "file://artifacts/fierce-rev/public/images/led-kit.png"
+type = "image"
+title = "LED underglow kit"
+
+[[generated]]
+id = "2EOVsz39JEMngiZo2nKZZ"
+uri = "file://artifacts/fierce-rev/public/images/exhaust-tip.png"
+type = "image"
+title = "Titanium exhaust tip"
+
+[[generated]]
+id = "hL1FNgeGX9G6LyCnge8ve"
+uri = "file://artifacts/fierce-rev/public/images/brake-caliper.png"
+type = "image"
+title = "Brake caliper"
+
+[[generated]]
+id = "67Ovw_PlLu03yDmFLkyeL"
+uri = "file://artifacts/fierce-rev/public/images/spoiler.png"
+type = "image"
+title = "Carbon spoiler"

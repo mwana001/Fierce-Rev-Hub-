@@ -1,0 +1,81 @@
+Create a modern, high-converting eCommerce website inspired by a premium automotive gear and accessories store.
+
+Brand name: "Fierce Rev Gear Hub"
+
+STYLE & DESIGN:
+- Dark, aggressive, premium aesthetic (black, red, metallic accents)
+- Automotive / performance / street culture vibe
+- Clean UI with bold typography and high-contrast visuals
+- Smooth animations (hover effects, product zoom, fade-ins)
+- Mobile-first and fully responsive
+
+HOMEPAGE STRUCTURE:
+1. Hero Section:
+   - Full-width banner with a high-performance car background
+   - Bold headline like: "Unleash Performance. Drive Fierce."
+   - CTA buttons: "Shop Now" and "Explore Gear"
+
+2. Featured Products Section:
+   - Grid layout (3–4 columns desktop)
+   - Product cards with image, name, price, and “Add to Cart”
+   - Hover effect: quick view / zoom
+
+3. Categories Section:
+   - Categories like:
+     - Car Accessories
+     - Interior Mods
+     - Exterior Mods
+     - Performance Gear
+   - Each with image tiles
+
+4. Best Sellers / Trending:
+   - Highlight top-selling products with badges
+
+5. Why Choose Us:
+   - Icons + short text:
+     - Fast Delivery
+     - Premium Quality
+     - Trusted by Drivers
+     - Secure Payments
+
+6. Testimonials:
+   - Customer reviews with avatars
+
+7. Newsletter Section:
+   - “Join the crew” email signup
+
+8. Footer:
+   - Links (Shop, Contact, About, FAQs)
+   - Social media icons
+   - Payment methods
+
+PRODUCT PAGE:
+- Large product images gallery
+- Product title, price, description
+- Variant selection (if needed)
+- Add to cart button
+- Related products section
+
+FUNCTIONALITY:
+- Shopping cart system
+- Checkout flow (simple, fast)
+- Product filtering (by category, price)
+- Search bar
+- Wishlist (optional)
+- Admin-friendly product management
+
+EXTRA FEATURES:
+- “Sold Out” badge for hype marketing
+- Countdown timer for limited offers
+- Instagram-style product showcase section
+
+COPY TONE:
+- Bold, confident, performance-driven
+- Short punchy lines (not generic AI tone)
+
+TECH STACK (if applicable):
+- Use modern frontend (React / Next.js or equivalent)
+- Fast loading and SEO optimized
+
+GOAL:
+Create a visually striking store that feels premium, builds hype, and drives conversions.
